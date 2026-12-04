@@ -15,6 +15,7 @@ const dbConfig = {
     user: process.env.DB_USER || 'root',
     password: process.env.DB_PASSWORD || 'root',
     database: process.env.DB_NAME || 'user_db',
+    allowPublicKeyRetrieval: true,
     port: 3306
 };
 
